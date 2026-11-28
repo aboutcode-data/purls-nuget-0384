@@ -1,4 +1,11 @@
 - pkg:nuget/SiliconFlow@0.0.0-dev
+- pkg:nuget/SiliconFlow@0.0.0-dev.27
 - pkg:nuget/SiliconFlow@0.0.0-dev.3
 - pkg:nuget/SiliconFlow@0.0.0-dev.5
 - pkg:nuget/SiliconFlow@0.0.0-dev.6
+- pkg:nuget/SiliconFlow@1.0.1-dev.41
+- pkg:nuget/SiliconFlow@1.0.1-dev.48
+- pkg:nuget/SiliconFlow@1.0.1-dev.58
+- pkg:nuget/SiliconFlow@1.0.1-dev.59
+- pkg:nuget/SiliconFlow@1.0.1-dev.71
+- pkg:nuget/SiliconFlow@1.0.1-dev.72
