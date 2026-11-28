@@ -5,3 +5,5 @@
 - pkg:nuget/Cogito.Azure.KeyVault.Autofac@0.1.22
 - pkg:nuget/Cogito.Azure.KeyVault.Autofac@1.0.1
 - pkg:nuget/Cogito.Azure.KeyVault.Autofac@1.0.2
+- pkg:nuget/Cogito.Azure.KeyVault.Autofac@1.0.8
+- pkg:nuget/Cogito.Azure.KeyVault.Autofac@1.0.9
