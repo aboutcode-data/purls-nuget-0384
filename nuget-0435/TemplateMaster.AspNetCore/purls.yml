@@ -2,3 +2,8 @@
 - pkg:nuget/TemplateMaster.AspNetCore@1.0.227
 - pkg:nuget/TemplateMaster.AspNetCore@1.0.230
 - pkg:nuget/TemplateMaster.AspNetCore@1.0.240
+- pkg:nuget/TemplateMaster.AspNetCore@1.0.264
+- pkg:nuget/TemplateMaster.AspNetCore@1.0.265
+- pkg:nuget/TemplateMaster.AspNetCore@1.0.272
+- pkg:nuget/TemplateMaster.AspNetCore@1.0.290
+- pkg:nuget/TemplateMaster.AspNetCore@1.0.304
