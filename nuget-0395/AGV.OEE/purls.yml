@@ -8,3 +8,5 @@
 - pkg:nuget/AGV.OEE@9.0.1
 - pkg:nuget/AGV.OEE@9.0.2
 - pkg:nuget/AGV.OEE@9.0.5
+- pkg:nuget/AGV.OEE@9.2.0
+- pkg:nuget/AGV.OEE@9.2.1
