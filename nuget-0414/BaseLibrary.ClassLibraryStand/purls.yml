@@ -144,3 +144,4 @@
 - pkg:nuget/BaseLibrary.ClassLibraryStand@25.4.3.2
 - pkg:nuget/BaseLibrary.ClassLibraryStand@25.6.12.1
 - pkg:nuget/BaseLibrary.ClassLibraryStand@25.7.31.1
+- pkg:nuget/BaseLibrary.ClassLibraryStand@26.11.29.1
