@@ -1,5 +1,6 @@
 - pkg:nuget/TKWF.Ext.Federation@0.15.1-preview.0.11
 - pkg:nuget/TKWF.Ext.Federation@0.15.1-preview.0.12
 - pkg:nuget/TKWF.Ext.Federation@0.17.1-preview.0.4
+- pkg:nuget/TKWF.Ext.Federation@0.19.1-preview.0.18
 - pkg:nuget/TKWF.Ext.Federation@0.3.1-preview.0.7
 - pkg:nuget/TKWF.Ext.Federation@0.7.1
