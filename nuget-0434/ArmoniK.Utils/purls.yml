@@ -364,5 +364,7 @@
 - pkg:nuget/ArmoniK.Utils@0.8.0-fllucidsaganrcy.15.sha.6229bf5
 - pkg:nuget/ArmoniK.Utils@0.8.0-renovateallmino.3.sha.080a18c
 - pkg:nuget/ArmoniK.Utils@0.8.0-renovatemajorgi.3.sha.00da804
+- pkg:nuget/ArmoniK.Utils@0.8.1-renovateallmino.1.sha.d2c812d
+- pkg:nuget/ArmoniK.Utils@0.8.1-renovatemajordo.1.sha.7afd536
 - pkg:nuget/ArmoniK.Utils@1.0.1-iaaddmakerelease.16.ceadefb
 - pkg:nuget/ArmoniK.Utils@1.0.1-iaaddmakerelease.2.8aa642a
