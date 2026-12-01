@@ -208,3 +208,4 @@
 - pkg:nuget/Stateless@5.20.1
 - pkg:nuget/Stateless@5.20.1-dev-41074904743
 - pkg:nuget/Stateless@5.20.1-dev-41076115987
+- pkg:nuget/Stateless@5.21.1-alpha.0.1
