@@ -1,4 +1,5 @@
 - pkg:nuget/Soenneker.Utils.Strings.HammingDistance@11.0.334
+- pkg:nuget/Soenneker.Utils.Strings.HammingDistance@11.0.336
 - pkg:nuget/Soenneker.Utils.Strings.HammingDistance@3.0.1
 - pkg:nuget/Soenneker.Utils.Strings.HammingDistance@3.0.10
 - pkg:nuget/Soenneker.Utils.Strings.HammingDistance@3.0.100
