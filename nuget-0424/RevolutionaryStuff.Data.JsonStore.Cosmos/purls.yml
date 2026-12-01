@@ -13,6 +13,7 @@
 - pkg:nuget/RevolutionaryStuff.Data.JsonStore.Cosmos@4.178.100
 - pkg:nuget/RevolutionaryStuff.Data.JsonStore.Cosmos@4.2.80
 - pkg:nuget/RevolutionaryStuff.Data.JsonStore.Cosmos@4.205.100
+- pkg:nuget/RevolutionaryStuff.Data.JsonStore.Cosmos@4.213.110
 - pkg:nuget/RevolutionaryStuff.Data.JsonStore.Cosmos@4.25.80
 - pkg:nuget/RevolutionaryStuff.Data.JsonStore.Cosmos@4.26.80
 - pkg:nuget/RevolutionaryStuff.Data.JsonStore.Cosmos@4.30.80
