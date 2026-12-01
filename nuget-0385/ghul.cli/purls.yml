@@ -17,6 +17,7 @@
 - pkg:nuget/ghul.cli@0.62.3
 - pkg:nuget/ghul.cli@0.65.0
 - pkg:nuget/ghul.cli@10.10.1
+- pkg:nuget/ghul.cli@10.11.0
 - pkg:nuget/ghul.cli@10.3.1
 - pkg:nuget/ghul.cli@10.6.0
 - pkg:nuget/ghul.cli@10.7.1
