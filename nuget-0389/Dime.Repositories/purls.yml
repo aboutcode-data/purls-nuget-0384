@@ -29,3 +29,5 @@
 - pkg:nuget/Dime.Repositories@2.0.0-alpha.8
 - pkg:nuget/Dime.Repositories@2.0.0-alpha.9
 - pkg:nuget/Dime.Repositories@2.0.1
+- pkg:nuget/Dime.Repositories@3.4.0
+- pkg:nuget/Dime.Repositories@3.6.0
