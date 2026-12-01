@@ -66,6 +66,8 @@
 - pkg:nuget/VeloxDev.Core@10.0.1
 - pkg:nuget/VeloxDev.Core@10.1.0
 - pkg:nuget/VeloxDev.Core@11.2.0
+- pkg:nuget/VeloxDev.Core@12.2.0
+- pkg:nuget/VeloxDev.Core@12.3.0
 - pkg:nuget/VeloxDev.Core@2.0.0
 - pkg:nuget/VeloxDev.Core@2.0.0-preview
 - pkg:nuget/VeloxDev.Core@2.0.0-rc.2
