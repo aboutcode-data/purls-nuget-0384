@@ -13,6 +13,9 @@
 - pkg:nuget/Soenneker.Validators.Yahoo.Exists@11.0.2915
 - pkg:nuget/Soenneker.Validators.Yahoo.Exists@11.0.2919
 - pkg:nuget/Soenneker.Validators.Yahoo.Exists@11.0.2920
+- pkg:nuget/Soenneker.Validators.Yahoo.Exists@11.0.2929
+- pkg:nuget/Soenneker.Validators.Yahoo.Exists@11.0.2931
+- pkg:nuget/Soenneker.Validators.Yahoo.Exists@11.0.2935
 - pkg:nuget/Soenneker.Validators.Yahoo.Exists@2.1.1
 - pkg:nuget/Soenneker.Validators.Yahoo.Exists@2.1.10
 - pkg:nuget/Soenneker.Validators.Yahoo.Exists@2.1.100
