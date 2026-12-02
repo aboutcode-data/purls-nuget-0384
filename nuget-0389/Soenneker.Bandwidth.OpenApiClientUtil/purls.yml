@@ -9,6 +9,7 @@
 - pkg:nuget/Soenneker.Bandwidth.OpenApiClientUtil@11.0.285
 - pkg:nuget/Soenneker.Bandwidth.OpenApiClientUtil@11.0.291
 - pkg:nuget/Soenneker.Bandwidth.OpenApiClientUtil@11.0.294
+- pkg:nuget/Soenneker.Bandwidth.OpenApiClientUtil@11.0.298
 - pkg:nuget/Soenneker.Bandwidth.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Bandwidth.OpenApiClientUtil@4.0.101
 - pkg:nuget/Soenneker.Bandwidth.OpenApiClientUtil@4.0.109
