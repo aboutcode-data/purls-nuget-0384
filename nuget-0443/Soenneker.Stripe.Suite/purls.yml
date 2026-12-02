@@ -20,6 +20,8 @@
 - pkg:nuget/Soenneker.Stripe.Suite@11.0.3336
 - pkg:nuget/Soenneker.Stripe.Suite@11.0.3337
 - pkg:nuget/Soenneker.Stripe.Suite@11.0.3355
+- pkg:nuget/Soenneker.Stripe.Suite@11.0.3359
+- pkg:nuget/Soenneker.Stripe.Suite@11.0.3370
 - pkg:nuget/Soenneker.Stripe.Suite@3.0.1
 - pkg:nuget/Soenneker.Stripe.Suite@3.0.10
 - pkg:nuget/Soenneker.Stripe.Suite@3.0.100
