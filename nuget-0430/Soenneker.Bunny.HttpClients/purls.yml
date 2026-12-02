@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Bunny.HttpClients@11.0.154
 - pkg:nuget/Soenneker.Bunny.HttpClients@11.0.156
 - pkg:nuget/Soenneker.Bunny.HttpClients@11.0.162
+- pkg:nuget/Soenneker.Bunny.HttpClients@11.0.164
 - pkg:nuget/Soenneker.Bunny.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Bunny.HttpClients@4.0.103
 - pkg:nuget/Soenneker.Bunny.HttpClients@4.0.107
