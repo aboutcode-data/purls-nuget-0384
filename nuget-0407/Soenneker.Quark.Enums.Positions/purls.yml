@@ -2,6 +2,8 @@
 - pkg:nuget/Soenneker.Quark.Enums.Positions@11.0.103
 - pkg:nuget/Soenneker.Quark.Enums.Positions@11.0.104
 - pkg:nuget/Soenneker.Quark.Enums.Positions@11.0.105
+- pkg:nuget/Soenneker.Quark.Enums.Positions@11.0.111
+- pkg:nuget/Soenneker.Quark.Enums.Positions@11.0.112
 - pkg:nuget/Soenneker.Quark.Enums.Positions@3.0.1
 - pkg:nuget/Soenneker.Quark.Enums.Positions@3.0.3
 - pkg:nuget/Soenneker.Quark.Enums.Positions@3.0.4
