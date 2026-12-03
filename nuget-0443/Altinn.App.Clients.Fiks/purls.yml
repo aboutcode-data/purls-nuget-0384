@@ -1,5 +1,9 @@
 - pkg:nuget/Altinn.App.Clients.Fiks@8.10.0-preview.2
 - pkg:nuget/Altinn.App.Clients.Fiks@8.10.1
+- pkg:nuget/Altinn.App.Clients.Fiks@8.12.10
+- pkg:nuget/Altinn.App.Clients.Fiks@8.12.14
 - pkg:nuget/Altinn.App.Clients.Fiks@8.12.2
 - pkg:nuget/Altinn.App.Clients.Fiks@8.12.6
 - pkg:nuget/Altinn.App.Clients.Fiks@8.9.0-preview.3
+- pkg:nuget/Altinn.App.Clients.Fiks@9.0.0-preview.13
+- pkg:nuget/Altinn.App.Clients.Fiks@9.0.0-preview.14
