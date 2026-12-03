@@ -1,3 +1,4 @@
+- pkg:nuget/Moryx.Notifications@10.16.0
 - pkg:nuget/Moryx.Notifications@5.0.0
 - pkg:nuget/Moryx.Notifications@5.1.0
 - pkg:nuget/Moryx.Notifications@5.1.1
