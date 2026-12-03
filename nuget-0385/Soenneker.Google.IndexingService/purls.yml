@@ -8,6 +8,10 @@
 - pkg:nuget/Soenneker.Google.IndexingService@11.0.2448
 - pkg:nuget/Soenneker.Google.IndexingService@11.0.2450
 - pkg:nuget/Soenneker.Google.IndexingService@11.0.2454
+- pkg:nuget/Soenneker.Google.IndexingService@11.0.2458
+- pkg:nuget/Soenneker.Google.IndexingService@11.0.2459
+- pkg:nuget/Soenneker.Google.IndexingService@11.0.2462
+- pkg:nuget/Soenneker.Google.IndexingService@11.0.2465
 - pkg:nuget/Soenneker.Google.IndexingService@2.1.1
 - pkg:nuget/Soenneker.Google.IndexingService@2.1.10
 - pkg:nuget/Soenneker.Google.IndexingService@2.1.100
