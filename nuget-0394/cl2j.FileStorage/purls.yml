@@ -5,3 +5,9 @@
 - pkg:nuget/cl2j.FileStorage@1.0.6
 - pkg:nuget/cl2j.FileStorage@1.0.7
 - pkg:nuget/cl2j.FileStorage@1.0.8
+- pkg:nuget/cl2j.FileStorage@5.0.0
+- pkg:nuget/cl2j.FileStorage@5.2.0
+- pkg:nuget/cl2j.FileStorage@6.3.0
+- pkg:nuget/cl2j.FileStorage@6.5.0
+- pkg:nuget/cl2j.FileStorage@6.5.3
+- pkg:nuget/cl2j.FileStorage@6.6.1
