@@ -22,4 +22,5 @@
 - pkg:nuget/Euclid@0.7.0
 - pkg:nuget/Euclid@0.8.0
 - pkg:nuget/Euclid@0.9.0
+- pkg:nuget/Euclid@1.0.0-alpha4
 - pkg:nuget/Euclid@2022.10.5
