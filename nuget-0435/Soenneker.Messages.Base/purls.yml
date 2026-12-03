@@ -149,6 +149,9 @@
 - pkg:nuget/Soenneker.Messages.Base@11.0.1232
 - pkg:nuget/Soenneker.Messages.Base@11.0.1239
 - pkg:nuget/Soenneker.Messages.Base@11.0.1241
+- pkg:nuget/Soenneker.Messages.Base@11.0.1252
+- pkg:nuget/Soenneker.Messages.Base@11.0.1253
+- pkg:nuget/Soenneker.Messages.Base@11.0.1254
 - pkg:nuget/Soenneker.Messages.Base@2.0.1
 - pkg:nuget/Soenneker.Messages.Base@2.0.148
 - pkg:nuget/Soenneker.Messages.Base@2.0.149
