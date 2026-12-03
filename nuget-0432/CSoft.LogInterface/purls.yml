@@ -1,4 +1,5 @@
 - pkg:nuget/CSoft.LogInterface@1.0.0
+- pkg:nuget/CSoft.LogInterface@11.0.0
 - pkg:nuget/CSoft.LogInterface@5.0.0
 - pkg:nuget/CSoft.LogInterface@5.0.1
 - pkg:nuget/CSoft.LogInterface@5.0.2
