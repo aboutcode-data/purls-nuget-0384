@@ -6,6 +6,7 @@
 - pkg:nuget/CronRadar@1.0.10
 - pkg:nuget/CronRadar@1.0.11
 - pkg:nuget/CronRadar@1.0.12
+- pkg:nuget/CronRadar@1.0.15
 - pkg:nuget/CronRadar@1.0.2
 - pkg:nuget/CronRadar@1.0.3
 - pkg:nuget/CronRadar@1.0.4
