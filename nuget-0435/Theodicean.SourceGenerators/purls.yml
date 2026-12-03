@@ -3,4 +3,6 @@
 - pkg:nuget/Theodicean.SourceGenerators@0.0.1-pre5
 - pkg:nuget/Theodicean.SourceGenerators@0.0.1-pre6
 - pkg:nuget/Theodicean.SourceGenerators@0.0.1-pre7
+- pkg:nuget/Theodicean.SourceGenerators@0.0.12
+- pkg:nuget/Theodicean.SourceGenerators@0.0.14
 - pkg:nuget/Theodicean.SourceGenerators@0.0.4-pre01
