@@ -14,6 +14,11 @@
 - pkg:nuget/Soenneker.MsTeams.Util@11.0.1354
 - pkg:nuget/Soenneker.MsTeams.Util@11.0.1379
 - pkg:nuget/Soenneker.MsTeams.Util@11.0.1397
+- pkg:nuget/Soenneker.MsTeams.Util@11.0.1401
+- pkg:nuget/Soenneker.MsTeams.Util@11.0.1402
+- pkg:nuget/Soenneker.MsTeams.Util@11.0.1412
+- pkg:nuget/Soenneker.MsTeams.Util@11.0.1414
+- pkg:nuget/Soenneker.MsTeams.Util@11.0.1420
 - pkg:nuget/Soenneker.MsTeams.Util@3.0.1
 - pkg:nuget/Soenneker.MsTeams.Util@3.0.10
 - pkg:nuget/Soenneker.MsTeams.Util@3.0.100
