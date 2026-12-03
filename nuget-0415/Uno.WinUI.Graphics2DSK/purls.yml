@@ -947,6 +947,7 @@
 - pkg:nuget/Uno.WinUI.Graphics2DSK@6.8.0-dev.393
 - pkg:nuget/Uno.WinUI.Graphics2DSK@6.8.0-dev.436
 - pkg:nuget/Uno.WinUI.Graphics2DSK@6.8.0-dev.437
+- pkg:nuget/Uno.WinUI.Graphics2DSK@6.8.0-dev.443
 - pkg:nuget/Uno.WinUI.Graphics2DSK@7.0.0-dev.1254
 - pkg:nuget/Uno.WinUI.Graphics2DSK@7.0.0-dev.1447
 - pkg:nuget/Uno.WinUI.Graphics2DSK@7.0.0-dev.1455
@@ -1048,4 +1049,6 @@
 - pkg:nuget/Uno.WinUI.Graphics2DSK@7.1.0-dev.653
 - pkg:nuget/Uno.WinUI.Graphics2DSK@7.1.0-dev.673
 - pkg:nuget/Uno.WinUI.Graphics2DSK@7.1.0-dev.677
+- pkg:nuget/Uno.WinUI.Graphics2DSK@7.1.0-dev.681
+- pkg:nuget/Uno.WinUI.Graphics2DSK@7.1.0-dev.687
 - pkg:nuget/Uno.WinUI.Graphics2DSK@7.1.0-dev.77
