@@ -166,6 +166,7 @@
 - pkg:nuget/Soenneker.Utils.Jwt@11.0.1543
 - pkg:nuget/Soenneker.Utils.Jwt@11.0.1546
 - pkg:nuget/Soenneker.Utils.Jwt@11.0.1562
+- pkg:nuget/Soenneker.Utils.Jwt@11.0.1568
 - pkg:nuget/Soenneker.Utils.Jwt@2.0.1
 - pkg:nuget/Soenneker.Utils.Jwt@2.0.165
 - pkg:nuget/Soenneker.Utils.Jwt@2.0.166
