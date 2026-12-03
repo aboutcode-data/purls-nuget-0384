@@ -1,5 +1,8 @@
 - pkg:nuget/Qpick.DeepCopy@1.0.0
 - pkg:nuget/Qpick.DeepCopy@4.7.26176.924
+- pkg:nuget/Qpick.DeepCopy@4.7.26230.1242
+- pkg:nuget/Qpick.DeepCopy@4.7.26251.1340
+- pkg:nuget/Qpick.DeepCopy@4.7.26257.1446
 - pkg:nuget/Qpick.DeepCopy@4.8.26169.1645-Beta
 - pkg:nuget/Qpick.DeepCopy@4.8.26172.1101-Beta
 - pkg:nuget/Qpick.DeepCopy@4.8.26172.1148-Beta
@@ -7,3 +10,5 @@
 - pkg:nuget/Qpick.DeepCopy@4.8.26172.1208-Beta
 - pkg:nuget/Qpick.DeepCopy@4.8.26172.1230-Beta
 - pkg:nuget/Qpick.DeepCopy@4.8.26172.1236-Beta
+- pkg:nuget/Qpick.DeepCopy@4.8.26273.1600-Beta
+- pkg:nuget/Qpick.DeepCopy@4.8.26308.1341-Beta
