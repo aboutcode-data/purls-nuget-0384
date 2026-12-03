@@ -91,4 +91,5 @@
 - pkg:nuget/Sagara.Core.Logging.Serilog@5.9.2
 - pkg:nuget/Sagara.Core.Logging.Serilog@5.9.9
 - pkg:nuget/Sagara.Core.Logging.Serilog@6.0.0-preview.17
+- pkg:nuget/Sagara.Core.Logging.Serilog@6.0.2
 - pkg:nuget/Sagara.Core.Logging.Serilog@7.0.0-preview.4
