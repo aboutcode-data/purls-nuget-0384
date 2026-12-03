@@ -10,3 +10,5 @@
 - pkg:nuget/RonSijm.Humidifier.Json@0.2.18500
 - pkg:nuget/RonSijm.Humidifier.Json@0.2.18600
 - pkg:nuget/RonSijm.Humidifier.Json@0.2.188
+- pkg:nuget/RonSijm.Humidifier.Json@0.2.27300
+- pkg:nuget/RonSijm.Humidifier.Json@0.3.27300-dotnet11
