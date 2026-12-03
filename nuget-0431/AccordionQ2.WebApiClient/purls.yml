@@ -1,1 +1,6 @@
 - pkg:nuget/AccordionQ2.WebApiClient@5.10.0
+- pkg:nuget/AccordionQ2.WebApiClient@5.13.0
+- pkg:nuget/AccordionQ2.WebApiClient@5.17.0
+- pkg:nuget/AccordionQ2.WebApiClient@5.18.0
+- pkg:nuget/AccordionQ2.WebApiClient@5.21.0
+- pkg:nuget/AccordionQ2.WebApiClient@7.0.0
