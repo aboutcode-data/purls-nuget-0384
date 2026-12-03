@@ -1,0 +1,4 @@
+- pkg:nuget/Excalibur.Dispatch.AspNetCore@10.0.0-alpha.14
+- pkg:nuget/Excalibur.Dispatch.AspNetCore@10.0.0-alpha.9
+- pkg:nuget/Excalibur.Dispatch.AspNetCore@3.0.0-alpha.214
+- pkg:nuget/Excalibur.Dispatch.AspNetCore@3.0.0-alpha.216
