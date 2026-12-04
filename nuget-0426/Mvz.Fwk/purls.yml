@@ -117,3 +117,4 @@
 - pkg:nuget/Mvz.Fwk@3.1.7
 - pkg:nuget/Mvz.Fwk@3.1.8
 - pkg:nuget/Mvz.Fwk@3.1.9
+- pkg:nuget/Mvz.Fwk@4.2.0-preview.1
