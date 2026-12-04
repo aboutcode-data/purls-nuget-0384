@@ -74,6 +74,7 @@
 - pkg:nuget/GnossApiWrapper.NetCore@6.2.4
 - pkg:nuget/GnossApiWrapper.NetCore@8.0.0
 - pkg:nuget/GnossApiWrapper.NetCore@8.0.1
+- pkg:nuget/GnossApiWrapper.NetCore@8.0.10
 - pkg:nuget/GnossApiWrapper.NetCore@8.0.2
 - pkg:nuget/GnossApiWrapper.NetCore@8.0.3
 - pkg:nuget/GnossApiWrapper.NetCore@8.0.4
