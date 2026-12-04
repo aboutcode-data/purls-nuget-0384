@@ -1,5 +1,6 @@
 - pkg:nuget/ZhileTime.Hope.UserPoints.HttpApi.Client@11.0.0
 - pkg:nuget/ZhileTime.Hope.UserPoints.HttpApi.Client@12.1.0
+- pkg:nuget/ZhileTime.Hope.UserPoints.HttpApi.Client@13.1.0
 - pkg:nuget/ZhileTime.Hope.UserPoints.HttpApi.Client@3.0.0
 - pkg:nuget/ZhileTime.Hope.UserPoints.HttpApi.Client@3.0.1
 - pkg:nuget/ZhileTime.Hope.UserPoints.HttpApi.Client@3.0.2
