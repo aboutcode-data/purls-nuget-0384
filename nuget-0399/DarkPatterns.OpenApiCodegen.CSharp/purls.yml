@@ -10,3 +10,6 @@
 - pkg:nuget/DarkPatterns.OpenApiCodegen.CSharp@0.25.1
 - pkg:nuget/DarkPatterns.OpenApiCodegen.CSharp@0.25.2
 - pkg:nuget/DarkPatterns.OpenApiCodegen.CSharp@0.25.3
+- pkg:nuget/DarkPatterns.OpenApiCodegen.CSharp@0.29.0
+- pkg:nuget/DarkPatterns.OpenApiCodegen.CSharp@0.31.2
+- pkg:nuget/DarkPatterns.OpenApiCodegen.CSharp@0.32.0
