@@ -4713,5 +4713,8 @@
 - pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.696
 - pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.700
 - pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.736
+- pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.747
 - pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.75
+- pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.759
+- pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.760
 - pkg:nuget/Uno.Foundation.Runtime.WebAssembly@7.1.0-dev.77
