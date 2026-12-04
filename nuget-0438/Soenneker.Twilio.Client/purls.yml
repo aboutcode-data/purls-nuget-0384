@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Twilio.Client@11.0.1276
 - pkg:nuget/Soenneker.Twilio.Client@11.0.1280
 - pkg:nuget/Soenneker.Twilio.Client@11.0.1281
+- pkg:nuget/Soenneker.Twilio.Client@11.0.1286
 - pkg:nuget/Soenneker.Twilio.Client@2.1.1
 - pkg:nuget/Soenneker.Twilio.Client@2.1.10
 - pkg:nuget/Soenneker.Twilio.Client@2.1.100
