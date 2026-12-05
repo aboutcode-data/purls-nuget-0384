@@ -3,6 +3,11 @@
 - pkg:nuget/OBaseDrive@26.10.25
 - pkg:nuget/OBaseDrive@26.10.31
 - pkg:nuget/OBaseDrive@26.11.1
+- pkg:nuget/OBaseDrive@26.11.16
+- pkg:nuget/OBaseDrive@26.11.19
+- pkg:nuget/OBaseDrive@26.11.20
+- pkg:nuget/OBaseDrive@26.11.30
+- pkg:nuget/OBaseDrive@26.12.1
 - pkg:nuget/OBaseDrive@26.8.17
 - pkg:nuget/OBaseDrive@26.8.27
 - pkg:nuget/OBaseDrive@26.8.28
