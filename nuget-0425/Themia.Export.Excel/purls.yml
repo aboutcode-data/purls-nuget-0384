@@ -17,5 +17,7 @@
 - pkg:nuget/Themia.Export.Excel@0.67.0
 - pkg:nuget/Themia.Export.Excel@0.67.2
 - pkg:nuget/Themia.Export.Excel@0.72.3
+- pkg:nuget/Themia.Export.Excel@0.73.3
+- pkg:nuget/Themia.Export.Excel@0.73.4
 - pkg:nuget/Themia.Export.Excel@0.8.2
 - pkg:nuget/Themia.Export.Excel@0.8.3
