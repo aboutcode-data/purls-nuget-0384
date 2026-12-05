@@ -5,6 +5,9 @@
 - pkg:nuget/OBaseOpenCV@26.10.25
 - pkg:nuget/OBaseOpenCV@26.10.31
 - pkg:nuget/OBaseOpenCV@26.10.35
+- pkg:nuget/OBaseOpenCV@26.11.11
+- pkg:nuget/OBaseOpenCV@26.11.16
+- pkg:nuget/OBaseOpenCV@26.11.30
 - pkg:nuget/OBaseOpenCV@26.3.26
 - pkg:nuget/OBaseOpenCV@26.3.27
 - pkg:nuget/OBaseOpenCV@26.3.28

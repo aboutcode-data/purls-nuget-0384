@@ -4,6 +4,11 @@
 - pkg:nuget/OBaseIPLoc@26.10.31
 - pkg:nuget/OBaseIPLoc@26.10.35
 - pkg:nuget/OBaseIPLoc@26.11.1
+- pkg:nuget/OBaseIPLoc@26.11.16
+- pkg:nuget/OBaseIPLoc@26.11.19
+- pkg:nuget/OBaseIPLoc@26.11.20
+- pkg:nuget/OBaseIPLoc@26.11.30
+- pkg:nuget/OBaseIPLoc@26.12.1
 - pkg:nuget/OBaseIPLoc@26.8.27
 - pkg:nuget/OBaseIPLoc@26.8.28
 - pkg:nuget/OBaseIPLoc@26.9.11
