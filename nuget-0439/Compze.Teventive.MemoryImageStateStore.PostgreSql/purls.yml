@@ -1,2 +1,4 @@
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.PostgreSql@0.2.3-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.PostgreSql@0.3.0-alpha
+- pkg:nuget/Compze.Teventive.MemoryImageStateStore.PostgreSql@0.3.10-alpha
+- pkg:nuget/Compze.Teventive.MemoryImageStateStore.PostgreSql@0.3.8-alpha
