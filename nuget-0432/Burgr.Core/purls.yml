@@ -3,6 +3,7 @@
 - pkg:nuget/Burgr.Core@1.0.5
 - pkg:nuget/Burgr.Core@1.0.7
 - pkg:nuget/Burgr.Core@1.0.8
+- pkg:nuget/Burgr.Core@1.13.0
 - pkg:nuget/Burgr.Core@1.2.0
 - pkg:nuget/Burgr.Core@1.2.1
 - pkg:nuget/Burgr.Core@1.4.0
