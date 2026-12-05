@@ -60,6 +60,7 @@
 - pkg:nuget/Backdash@0.6.9-preview
 - pkg:nuget/Backdash@0.7.1-preview
 - pkg:nuget/Backdash@0.8.0-preview
+- pkg:nuget/Backdash@0.8.10-preview
 - pkg:nuget/Backdash@0.8.2-preview
 - pkg:nuget/Backdash@0.8.5-preview
 - pkg:nuget/Backdash@0.8.9-preview
