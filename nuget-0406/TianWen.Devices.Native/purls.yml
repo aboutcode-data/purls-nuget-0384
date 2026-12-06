@@ -60,6 +60,7 @@
 - pkg:nuget/TianWen.Devices.Native@10.1.51831%2B2145f3355ed5917375dfa11f67435324283e6885
 - pkg:nuget/TianWen.Devices.Native@10.1.53711%2Bcf310e6717eb4ebd75ad7450e25c72ef2ff34ea9
 - pkg:nuget/TianWen.Devices.Native@10.1.54621%2Bc980a2bd7f5feb3ec144291d3c3d85f5ffddb38a
+- pkg:nuget/TianWen.Devices.Native@10.1.55991%2B24e3e62ed40ce90cf008a1614cc83bd5cae8cb1a
 - pkg:nuget/TianWen.Devices.Native@9.0.20141%2Bc845600941fde6b46565b2e0e26c46ec516a4a58
 - pkg:nuget/TianWen.Devices.Native@9.0.20151%2B822dd0c8bef041e5749531e15fac998a58aa5f73
 - pkg:nuget/TianWen.Devices.Native@9.0.20271%2Ba530548b940bc82eb70c4c5a540427b92f66aa08
