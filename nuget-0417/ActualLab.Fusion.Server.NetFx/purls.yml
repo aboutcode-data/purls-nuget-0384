@@ -116,6 +116,7 @@
 - pkg:nuget/ActualLab.Fusion.Server.NetFx@16.1.8
 - pkg:nuget/ActualLab.Fusion.Server.NetFx@16.2.11
 - pkg:nuget/ActualLab.Fusion.Server.NetFx@16.2.23
+- pkg:nuget/ActualLab.Fusion.Server.NetFx@16.2.45
 - pkg:nuget/ActualLab.Fusion.Server.NetFx@7.0.10
 - pkg:nuget/ActualLab.Fusion.Server.NetFx@7.0.12
 - pkg:nuget/ActualLab.Fusion.Server.NetFx@7.0.13
