@@ -54,3 +54,4 @@
 - pkg:nuget/Google.Cloud.Bigtable.Admin.V2@3.7.0
 - pkg:nuget/Google.Cloud.Bigtable.Admin.V2@3.8.0
 - pkg:nuget/Google.Cloud.Bigtable.Admin.V2@3.9.0
+- pkg:nuget/Google.Cloud.Bigtable.Admin.V2@4.1.0
