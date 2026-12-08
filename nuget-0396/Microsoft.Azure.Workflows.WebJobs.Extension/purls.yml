@@ -34,6 +34,7 @@
 - pkg:nuget/Microsoft.Azure.Workflows.WebJobs.Extension@1.160.21
 - pkg:nuget/Microsoft.Azure.Workflows.WebJobs.Extension@1.165.50
 - pkg:nuget/Microsoft.Azure.Workflows.WebJobs.Extension@1.19.5
+- pkg:nuget/Microsoft.Azure.Workflows.WebJobs.Extension@1.194.47
 - pkg:nuget/Microsoft.Azure.Workflows.WebJobs.Extension@1.2.0
 - pkg:nuget/Microsoft.Azure.Workflows.WebJobs.Extension@1.2.1
 - pkg:nuget/Microsoft.Azure.Workflows.WebJobs.Extension@1.2.18
