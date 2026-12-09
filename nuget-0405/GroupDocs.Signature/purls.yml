@@ -77,3 +77,4 @@
 - pkg:nuget/GroupDocs.Signature@25.1.0
 - pkg:nuget/GroupDocs.Signature@25.3.0
 - pkg:nuget/GroupDocs.Signature@25.6.0
+- pkg:nuget/GroupDocs.Signature@26.12.0
