@@ -35,6 +35,7 @@
 - pkg:nuget/Aiursoft.StatHub.SDK@10.0.52
 - pkg:nuget/Aiursoft.StatHub.SDK@10.0.55
 - pkg:nuget/Aiursoft.StatHub.SDK@10.0.57
+- pkg:nuget/Aiursoft.StatHub.SDK@10.1.1
 - pkg:nuget/Aiursoft.StatHub.SDK@8.0.0
 - pkg:nuget/Aiursoft.StatHub.SDK@8.0.1
 - pkg:nuget/Aiursoft.StatHub.SDK@8.0.10
