@@ -104,6 +104,8 @@
 - pkg:nuget/Soenneker.Blazor.Masonry@11.0.2646
 - pkg:nuget/Soenneker.Blazor.Masonry@11.0.2648
 - pkg:nuget/Soenneker.Blazor.Masonry@11.0.2652
+- pkg:nuget/Soenneker.Blazor.Masonry@11.0.2657
+- pkg:nuget/Soenneker.Blazor.Masonry@11.0.2658
 - pkg:nuget/Soenneker.Blazor.Masonry@2.0.1
 - pkg:nuget/Soenneker.Blazor.Masonry@2.0.2
 - pkg:nuget/Soenneker.Blazor.Masonry@2.0.3
