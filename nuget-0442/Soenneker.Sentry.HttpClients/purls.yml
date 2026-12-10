@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.Sentry.HttpClients@11.0.184
 - pkg:nuget/Soenneker.Sentry.HttpClients@11.0.189
 - pkg:nuget/Soenneker.Sentry.HttpClients@11.0.193
+- pkg:nuget/Soenneker.Sentry.HttpClients@11.0.197
+- pkg:nuget/Soenneker.Sentry.HttpClients@11.0.198
 - pkg:nuget/Soenneker.Sentry.HttpClients@4.0.121
 - pkg:nuget/Soenneker.Sentry.HttpClients@4.0.123
 - pkg:nuget/Soenneker.Sentry.HttpClients@4.0.130
