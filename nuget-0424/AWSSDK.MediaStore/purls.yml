@@ -1209,3 +1209,4 @@
 - pkg:nuget/AWSSDK.MediaStore@4.0.100.5
 - pkg:nuget/AWSSDK.MediaStore@4.0.100.8
 - pkg:nuget/AWSSDK.MediaStore@4.0.2.3
+- pkg:nuget/AWSSDK.MediaStore@4.1.0.5
