@@ -289,6 +289,7 @@
 - pkg:nuget/Soenneker.Queue.Client@11.0.3203
 - pkg:nuget/Soenneker.Queue.Client@11.0.3212
 - pkg:nuget/Soenneker.Queue.Client@11.0.3214
+- pkg:nuget/Soenneker.Queue.Client@11.0.3224
 - pkg:nuget/Soenneker.Queue.Client@2.0.1
 - pkg:nuget/Soenneker.Queue.Client@2.0.2
 - pkg:nuget/Soenneker.Queue.Client@2.0.282
