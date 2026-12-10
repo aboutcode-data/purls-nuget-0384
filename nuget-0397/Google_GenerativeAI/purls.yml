@@ -59,3 +59,4 @@
 - pkg:nuget/Google_GenerativeAI@3.2.0
 - pkg:nuget/Google_GenerativeAI@3.3.0
 - pkg:nuget/Google_GenerativeAI@3.6.4
+- pkg:nuget/Google_GenerativeAI@4.2.0
