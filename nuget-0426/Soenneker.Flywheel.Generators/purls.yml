@@ -36,6 +36,8 @@
 - pkg:nuget/Soenneker.Flywheel.Generators@11.0.660
 - pkg:nuget/Soenneker.Flywheel.Generators@11.0.676
 - pkg:nuget/Soenneker.Flywheel.Generators@11.0.679
+- pkg:nuget/Soenneker.Flywheel.Generators@11.0.685
+- pkg:nuget/Soenneker.Flywheel.Generators@11.0.687
 - pkg:nuget/Soenneker.Flywheel.Generators@4.0.7
 - pkg:nuget/Soenneker.Flywheel.Generators@5.0.103
 - pkg:nuget/Soenneker.Flywheel.Generators@5.0.106
