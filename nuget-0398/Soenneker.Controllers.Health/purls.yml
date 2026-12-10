@@ -4,6 +4,7 @@
 - pkg:nuget/Soenneker.Controllers.Health@11.0.225
 - pkg:nuget/Soenneker.Controllers.Health@11.0.229
 - pkg:nuget/Soenneker.Controllers.Health@11.0.234
+- pkg:nuget/Soenneker.Controllers.Health@11.0.238
 - pkg:nuget/Soenneker.Controllers.Health@3.0.1
 - pkg:nuget/Soenneker.Controllers.Health@3.0.10
 - pkg:nuget/Soenneker.Controllers.Health@3.0.11
