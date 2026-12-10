@@ -385,5 +385,6 @@
 - pkg:nuget/Titanium.Web.Proxy@7.0.24
 - pkg:nuget/Titanium.Web.Proxy@7.0.3-beta
 - pkg:nuget/Titanium.Web.Proxy@8.0.0-beta
+- pkg:nuget/Titanium.Web.Proxy@8.0.12
 - pkg:nuget/Titanium.Web.Proxy@8.0.2
 - pkg:nuget/Titanium.Web.Proxy@8.0.8-beta
