@@ -6,6 +6,7 @@
 - pkg:nuget/YS.Knife.Authorization.Core@0.0.135
 - pkg:nuget/YS.Knife.Authorization.Core@0.0.141
 - pkg:nuget/YS.Knife.Authorization.Core@0.0.142
+- pkg:nuget/YS.Knife.Authorization.Core@0.0.150
 - pkg:nuget/YS.Knife.Authorization.Core@0.0.77
 - pkg:nuget/YS.Knife.Authorization.Core@0.0.85
 - pkg:nuget/YS.Knife.Authorization.Core@0.0.97
