@@ -1225,3 +1225,4 @@
 - pkg:nuget/AWSSDK.MQ@4.0.3.31
 - pkg:nuget/AWSSDK.MQ@4.0.3.33
 - pkg:nuget/AWSSDK.MQ@4.0.4.3
+- pkg:nuget/AWSSDK.MQ@4.1.0.5
