@@ -6,6 +6,8 @@
 - pkg:nuget/Soenneker.ElevenLabs.HttpClients@11.0.187
 - pkg:nuget/Soenneker.ElevenLabs.HttpClients@11.0.193
 - pkg:nuget/Soenneker.ElevenLabs.HttpClients@11.0.202
+- pkg:nuget/Soenneker.ElevenLabs.HttpClients@11.0.205
+- pkg:nuget/Soenneker.ElevenLabs.HttpClients@11.0.209
 - pkg:nuget/Soenneker.ElevenLabs.HttpClients@4.0.108
 - pkg:nuget/Soenneker.ElevenLabs.HttpClients@4.0.113
 - pkg:nuget/Soenneker.ElevenLabs.HttpClients@4.0.115
