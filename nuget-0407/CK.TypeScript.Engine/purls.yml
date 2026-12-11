@@ -14,3 +14,4 @@
 - pkg:nuget/CK.TypeScript.Engine@0.31.0
 - pkg:nuget/CK.TypeScript.Engine@0.32.1
 - pkg:nuget/CK.TypeScript.Engine@1.0.0
+- pkg:nuget/CK.TypeScript.Engine@2.0.0
