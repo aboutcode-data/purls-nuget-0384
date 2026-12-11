@@ -199,4 +199,5 @@
 - pkg:nuget/CodeDesignPlus.Net.PubSub.Abstractions@1.0.0-beta.14088
 - pkg:nuget/CodeDesignPlus.Net.PubSub.Abstractions@1.0.0-rc.7140
 - pkg:nuget/CodeDesignPlus.Net.PubSub.Abstractions@10.0.0-beta.128
+- pkg:nuget/CodeDesignPlus.Net.PubSub.Abstractions@10.0.0-beta.253
 - pkg:nuget/CodeDesignPlus.Net.PubSub.Abstractions@10.0.0-beta.86
