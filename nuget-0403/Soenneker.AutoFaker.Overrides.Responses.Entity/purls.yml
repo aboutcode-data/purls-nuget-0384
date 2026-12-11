@@ -9,6 +9,7 @@
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Responses.Entity@11.0.300
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Responses.Entity@11.0.306
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Responses.Entity@11.0.314
+- pkg:nuget/Soenneker.AutoFaker.Overrides.Responses.Entity@11.0.315
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Responses.Entity@3.0.1
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Responses.Entity@3.0.10
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Responses.Entity@3.0.11
