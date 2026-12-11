@@ -20,3 +20,4 @@
 - pkg:nuget/AWSSDK.Extensions.Logging.Log4NetAdaptor@4.0.100.4
 - pkg:nuget/AWSSDK.Extensions.Logging.Log4NetAdaptor@4.0.100.5
 - pkg:nuget/AWSSDK.Extensions.Logging.Log4NetAdaptor@4.0.100.8
+- pkg:nuget/AWSSDK.Extensions.Logging.Log4NetAdaptor@4.1.0.6
