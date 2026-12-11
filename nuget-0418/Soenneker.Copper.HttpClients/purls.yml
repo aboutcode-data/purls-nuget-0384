@@ -5,6 +5,9 @@
 - pkg:nuget/Soenneker.Copper.HttpClients@11.0.118
 - pkg:nuget/Soenneker.Copper.HttpClients@11.0.126
 - pkg:nuget/Soenneker.Copper.HttpClients@11.0.128
+- pkg:nuget/Soenneker.Copper.HttpClients@11.0.131
+- pkg:nuget/Soenneker.Copper.HttpClients@11.0.135
+- pkg:nuget/Soenneker.Copper.HttpClients@11.0.138
 - pkg:nuget/Soenneker.Copper.HttpClients@11.0.91
 - pkg:nuget/Soenneker.Copper.HttpClients@11.0.96
 - pkg:nuget/Soenneker.Copper.HttpClients@4.0.20
