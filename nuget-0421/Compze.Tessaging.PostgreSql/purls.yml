@@ -9,4 +9,7 @@
 - pkg:nuget/Compze.Tessaging.PostgreSql@0.8.34-alpha
 - pkg:nuget/Compze.Tessaging.PostgreSql@0.8.42-alpha
 - pkg:nuget/Compze.Tessaging.PostgreSql@0.8.44-alpha
+- pkg:nuget/Compze.Tessaging.PostgreSql@0.8.60-alpha
+- pkg:nuget/Compze.Tessaging.PostgreSql@0.8.62-alpha
+- pkg:nuget/Compze.Tessaging.PostgreSql@0.8.63-alpha
 - pkg:nuget/Compze.Tessaging.PostgreSql@0.8.9-alpha
