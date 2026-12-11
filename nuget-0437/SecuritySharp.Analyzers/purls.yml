@@ -15,3 +15,4 @@
 - pkg:nuget/SecuritySharp.Analyzers@5.0.3
 - pkg:nuget/SecuritySharp.Analyzers@5.1.4
 - pkg:nuget/SecuritySharp.Analyzers@5.5.3
+- pkg:nuget/SecuritySharp.Analyzers@5.6.1
