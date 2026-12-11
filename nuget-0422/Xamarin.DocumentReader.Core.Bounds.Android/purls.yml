@@ -93,6 +93,7 @@
 - pkg:nuget/Xamarin.DocumentReader.Core.Bounds.Android@9.11.4033-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Bounds.Android@9.11.4063-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Bounds.Android@9.11.4124-rc
+- pkg:nuget/Xamarin.DocumentReader.Core.Bounds.Android@9.12.4199-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Bounds.Android@9.2.1777-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Bounds.Android@9.2.1861-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Bounds.Android@9.2.1897-rc
