@@ -4,6 +4,7 @@
 - pkg:nuget/Soenneker.Redis.Dump@11.0.205
 - pkg:nuget/Soenneker.Redis.Dump@11.0.212
 - pkg:nuget/Soenneker.Redis.Dump@11.0.220
+- pkg:nuget/Soenneker.Redis.Dump@11.0.242
 - pkg:nuget/Soenneker.Redis.Dump@4.0.105
 - pkg:nuget/Soenneker.Redis.Dump@4.0.121
 - pkg:nuget/Soenneker.Redis.Dump@4.0.126
