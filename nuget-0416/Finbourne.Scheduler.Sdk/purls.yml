@@ -163,3 +163,4 @@
 - pkg:nuget/Finbourne.Scheduler.Sdk@2.3.8
 - pkg:nuget/Finbourne.Scheduler.Sdk@2.3.9
 - pkg:nuget/Finbourne.Scheduler.Sdk@2.4.3
+- pkg:nuget/Finbourne.Scheduler.Sdk@3.0.5
