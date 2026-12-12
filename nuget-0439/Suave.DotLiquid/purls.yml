@@ -66,3 +66,5 @@
 - pkg:nuget/Suave.DotLiquid@2.6.2
 - pkg:nuget/Suave.DotLiquid@2.7.0-beta
 - pkg:nuget/Suave.DotLiquid@2.7.0-beta1
+- pkg:nuget/Suave.DotLiquid@4.1.0
+- pkg:nuget/Suave.DotLiquid@4.1.1
