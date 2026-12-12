@@ -104,3 +104,4 @@
 - pkg:nuget/NBomber.Http@6.1.0-beta.7
 - pkg:nuget/NBomber.Http@6.2.1
 - pkg:nuget/NBomber.Http@6.3.0-beta.1
+- pkg:nuget/NBomber.Http@7.1.0-beta.0
