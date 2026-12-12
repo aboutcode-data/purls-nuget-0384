@@ -201,3 +201,5 @@
 - pkg:nuget/CodeDesignPlus.Net.Event.Sourcing@1.0.0-rc.7140
 - pkg:nuget/CodeDesignPlus.Net.Event.Sourcing@10.0.0-beta.128
 - pkg:nuget/CodeDesignPlus.Net.Event.Sourcing@10.0.0-beta.86
+- pkg:nuget/CodeDesignPlus.Net.Event.Sourcing@11.0.0-beta.14463
+- pkg:nuget/CodeDesignPlus.Net.Event.Sourcing@11.0.0-beta.14474
