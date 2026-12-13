@@ -1,2 +1,4 @@
 - pkg:nuget/WoD.Sdk.Beta.Be.Data.Migrations.Cli@11.0.12-beta
 - pkg:nuget/WoD.Sdk.Beta.Be.Data.Migrations.Cli@11.0.13-beta
+- pkg:nuget/WoD.Sdk.Beta.Be.Data.Migrations.Cli@11.0.15-beta
+- pkg:nuget/WoD.Sdk.Beta.Be.Data.Migrations.Cli@11.0.17-beta
