@@ -9,3 +9,5 @@
 - pkg:nuget/EraTech.AI.Abstractions@2.2.36
 - pkg:nuget/EraTech.AI.Abstractions@2.2.39
 - pkg:nuget/EraTech.AI.Abstractions@2.2.45
+- pkg:nuget/EraTech.AI.Abstractions@2.4.1
+- pkg:nuget/EraTech.AI.Abstractions@2.4.2
