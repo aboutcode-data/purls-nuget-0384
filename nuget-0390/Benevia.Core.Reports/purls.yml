@@ -122,6 +122,7 @@
 - pkg:nuget/Benevia.Core.Reports@0.10.5-ci.875
 - pkg:nuget/Benevia.Core.Reports@0.10.5-ci.876
 - pkg:nuget/Benevia.Core.Reports@0.10.5-ci.878
+- pkg:nuget/Benevia.Core.Reports@0.10.5-ci.879
 - pkg:nuget/Benevia.Core.Reports@0.9.17-ci.115
 - pkg:nuget/Benevia.Core.Reports@0.9.17-ci.119
 - pkg:nuget/Benevia.Core.Reports@0.9.17-ci.123
