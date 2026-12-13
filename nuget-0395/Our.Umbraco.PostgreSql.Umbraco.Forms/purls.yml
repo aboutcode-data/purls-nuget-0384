@@ -7,3 +7,5 @@
 - pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.Forms@18.1.0
 - pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.Forms@18.2.5
 - pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.Forms@18.3.0-rc
+- pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.Forms@18.4.0
+- pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.Forms@19.0.0
