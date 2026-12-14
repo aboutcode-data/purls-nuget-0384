@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Gemini@11.0.695
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Gemini@11.0.709
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Gemini@11.0.710
+- pkg:nuget/Soenneker.SemanticKernel.Pool.Gemini@11.0.718
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Gemini@3.0.1
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Gemini@3.0.10
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Gemini@3.0.100
