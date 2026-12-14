@@ -14,3 +14,5 @@
 - pkg:nuget/Beep.ServiceBus@1.0.1-build.8
 - pkg:nuget/Beep.ServiceBus@1.0.1-build.86
 - pkg:nuget/Beep.ServiceBus@1.0.1-build.9
+- pkg:nuget/Beep.ServiceBus@1.0.1-build.97
+- pkg:nuget/Beep.ServiceBus@1.0.1-build.99

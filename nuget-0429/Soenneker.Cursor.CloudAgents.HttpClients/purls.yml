@@ -7,6 +7,9 @@
 - pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@11.0.192
 - pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@11.0.196
 - pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@11.0.210
+- pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@11.0.216
+- pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@11.0.218
+- pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@11.0.220
 - pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@4.0.117
 - pkg:nuget/Soenneker.Cursor.CloudAgents.HttpClients@4.0.118
