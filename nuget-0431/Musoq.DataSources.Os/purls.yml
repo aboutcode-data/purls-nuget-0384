@@ -46,4 +46,5 @@
 - pkg:nuget/Musoq.DataSources.Os@7.1.0
 - pkg:nuget/Musoq.DataSources.Os@8.5.0
 - pkg:nuget/Musoq.DataSources.Os@9.0.13
+- pkg:nuget/Musoq.DataSources.Os@9.0.15
 - pkg:nuget/Musoq.DataSources.Os@9.0.4-alpha.1
