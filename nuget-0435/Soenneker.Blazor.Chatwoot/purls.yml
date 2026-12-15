@@ -33,6 +33,9 @@
 - pkg:nuget/Soenneker.Blazor.Chatwoot@11.0.1272
 - pkg:nuget/Soenneker.Blazor.Chatwoot@11.0.1277
 - pkg:nuget/Soenneker.Blazor.Chatwoot@11.0.1280
+- pkg:nuget/Soenneker.Blazor.Chatwoot@11.0.1282
+- pkg:nuget/Soenneker.Blazor.Chatwoot@11.0.1283
+- pkg:nuget/Soenneker.Blazor.Chatwoot@11.0.1287
 - pkg:nuget/Soenneker.Blazor.Chatwoot@3.0.1
 - pkg:nuget/Soenneker.Blazor.Chatwoot@3.0.10
 - pkg:nuget/Soenneker.Blazor.Chatwoot@3.0.101
