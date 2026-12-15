@@ -176,5 +176,7 @@
 - pkg:nuget/OBaseFramework@26.9.21
 - pkg:nuget/OBaseFramework@26.9.29
 - pkg:nuget/OBaseFramework@27.0.1
+- pkg:nuget/OBaseFramework@27.0.11
+- pkg:nuget/OBaseFramework@27.0.12
 - pkg:nuget/OBaseFramework@27.0.3
 - pkg:nuget/OBaseFramework@27.0.5
