@@ -56,3 +56,6 @@
 - pkg:nuget/Devity.Blazor@2026.8.11.805
 - pkg:nuget/Devity.Blazor@2026.8.28.1627
 - pkg:nuget/Devity.Blazor@2027.2.0
+- pkg:nuget/Devity.Blazor@2028.0.2
+- pkg:nuget/Devity.Blazor@2028.1.0
+- pkg:nuget/Devity.Blazor@2028.1.1
