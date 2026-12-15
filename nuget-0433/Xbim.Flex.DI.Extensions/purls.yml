@@ -210,5 +210,6 @@
 - pkg:nuget/Xbim.Flex.DI.Extensions@2.0.552
 - pkg:nuget/Xbim.Flex.DI.Extensions@2.0.569-id-v3-client
 - pkg:nuget/Xbim.Flex.DI.Extensions@2.0.571
+- pkg:nuget/Xbim.Flex.DI.Extensions@2.0.588
 - pkg:nuget/Xbim.Flex.DI.Extensions@3.0.492-workflows-version-3
 - pkg:nuget/Xbim.Flex.DI.Extensions@3.0.493-workflows-version-3
