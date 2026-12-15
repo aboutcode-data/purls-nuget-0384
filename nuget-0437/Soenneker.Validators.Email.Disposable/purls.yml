@@ -31,6 +31,8 @@
 - pkg:nuget/Soenneker.Validators.Email.Disposable@11.0.4926
 - pkg:nuget/Soenneker.Validators.Email.Disposable@11.0.4951
 - pkg:nuget/Soenneker.Validators.Email.Disposable@11.0.4955
+- pkg:nuget/Soenneker.Validators.Email.Disposable@11.0.4961
+- pkg:nuget/Soenneker.Validators.Email.Disposable@11.0.4962
 - pkg:nuget/Soenneker.Validators.Email.Disposable@2.0.1
 - pkg:nuget/Soenneker.Validators.Email.Disposable@2.0.10
 - pkg:nuget/Soenneker.Validators.Email.Disposable@2.0.11
