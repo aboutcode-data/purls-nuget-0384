@@ -93,6 +93,8 @@
 - pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.11.4064-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.11.4125-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.12.4200-rc
+- pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.12.4232-rc
+- pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.12.4247-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.2.1778-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.2.1862-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.DocType.Android@9.2.1898-rc
