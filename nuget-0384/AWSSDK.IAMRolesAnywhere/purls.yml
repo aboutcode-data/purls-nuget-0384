@@ -674,4 +674,5 @@
 - pkg:nuget/AWSSDK.IAMRolesAnywhere@4.0.3.16
 - pkg:nuget/AWSSDK.IAMRolesAnywhere@4.0.3.24
 - pkg:nuget/AWSSDK.IAMRolesAnywhere@4.0.4.5
+- pkg:nuget/AWSSDK.IAMRolesAnywhere@4.1.100
 - pkg:nuget/AWSSDK.IAMRolesAnywhere@4.1.2.3
