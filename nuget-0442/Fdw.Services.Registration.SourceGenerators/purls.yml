@@ -8,3 +8,4 @@
 - pkg:nuget/Fdw.Services.Registration.SourceGenerators@1.5.2
 - pkg:nuget/Fdw.Services.Registration.SourceGenerators@1.5.3
 - pkg:nuget/Fdw.Services.Registration.SourceGenerators@1.5.7
+- pkg:nuget/Fdw.Services.Registration.SourceGenerators@1.7.2
