@@ -13,4 +13,6 @@
 - pkg:nuget/Moonwell.Json@0.38.0
 - pkg:nuget/Moonwell.Json@0.41.0
 - pkg:nuget/Moonwell.Json@0.44.0
+- pkg:nuget/Moonwell.Json@0.47.0
 - pkg:nuget/Moonwell.Json@0.6.0
+- pkg:nuget/Moonwell.Json@0.61.0
