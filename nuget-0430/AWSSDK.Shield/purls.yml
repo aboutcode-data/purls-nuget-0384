@@ -1243,3 +1243,4 @@
 - pkg:nuget/AWSSDK.Shield@4.0.100.8
 - pkg:nuget/AWSSDK.Shield@4.0.101
 - pkg:nuget/AWSSDK.Shield@4.0.2.3
+- pkg:nuget/AWSSDK.Shield@4.1.100
