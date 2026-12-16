@@ -113,6 +113,11 @@
 - pkg:nuget/Soenneker.Blazor.Masonry@11.0.2697
 - pkg:nuget/Soenneker.Blazor.Masonry@11.0.2701
 - pkg:nuget/Soenneker.Blazor.Masonry@11.0.2704
+- pkg:nuget/Soenneker.Blazor.Masonry@11.0.2723
+- pkg:nuget/Soenneker.Blazor.Masonry@11.0.2729
+- pkg:nuget/Soenneker.Blazor.Masonry@11.0.2733
+- pkg:nuget/Soenneker.Blazor.Masonry@11.0.2734
+- pkg:nuget/Soenneker.Blazor.Masonry@11.0.2740
 - pkg:nuget/Soenneker.Blazor.Masonry@2.0.1
 - pkg:nuget/Soenneker.Blazor.Masonry@2.0.2
 - pkg:nuget/Soenneker.Blazor.Masonry@2.0.3
