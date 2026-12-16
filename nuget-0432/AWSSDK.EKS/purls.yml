@@ -1240,3 +1240,4 @@
 - pkg:nuget/AWSSDK.EKS@4.0.6
 - pkg:nuget/AWSSDK.EKS@4.0.6.2
 - pkg:nuget/AWSSDK.EKS@4.0.6.6
+- pkg:nuget/AWSSDK.EKS@4.1.100
