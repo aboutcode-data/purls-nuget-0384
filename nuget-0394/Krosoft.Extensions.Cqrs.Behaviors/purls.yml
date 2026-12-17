@@ -92,6 +92,7 @@
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors@2026.11.16.13419
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors@2026.11.18.14105
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors@2026.11.2.12414
+- pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors@2026.12.17.15219
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors@2026.3.18.6150
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors@2026.3.18.6152
 - pkg:nuget/Krosoft.Extensions.Cqrs.Behaviors@2026.3.28.6281
