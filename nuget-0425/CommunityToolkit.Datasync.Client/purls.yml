@@ -1,4 +1,5 @@
 - pkg:nuget/CommunityToolkit.Datasync.Client@10.1.0
+- pkg:nuget/CommunityToolkit.Datasync.Client@11.0.0
 - pkg:nuget/CommunityToolkit.Datasync.Client@8.0.0
 - pkg:nuget/CommunityToolkit.Datasync.Client@8.0.1
 - pkg:nuget/CommunityToolkit.Datasync.Client@8.0.2

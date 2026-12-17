@@ -1,4 +1,5 @@
 - pkg:nuget/CommunityToolkit.Datasync.Server.NSwag@10.1.0
+- pkg:nuget/CommunityToolkit.Datasync.Server.NSwag@11.0.0
 - pkg:nuget/CommunityToolkit.Datasync.Server.NSwag@8.0.0
 - pkg:nuget/CommunityToolkit.Datasync.Server.NSwag@8.0.1
 - pkg:nuget/CommunityToolkit.Datasync.Server.NSwag@8.0.2
