@@ -177,3 +177,4 @@
 - pkg:nuget/GeneXus.Google.Cloud@1.37.23
 - pkg:nuget/GeneXus.Google.Cloud@1.38.15
 - pkg:nuget/GeneXus.Google.Cloud@1.39.4
+- pkg:nuget/GeneXus.Google.Cloud@1.5.20
