@@ -116,8 +116,10 @@
 - pkg:nuget/Pulumi.JuniperMist@0.14.0-alpha.1795674300
 - pkg:nuget/Pulumi.JuniperMist@0.14.0-alpha.1796264610
 - pkg:nuget/Pulumi.JuniperMist@0.14.0-alpha.1796711255
+- pkg:nuget/Pulumi.JuniperMist@0.14.2-alpha.0
 - pkg:nuget/Pulumi.JuniperMist@0.15.0-alpha.1797003283
 - pkg:nuget/Pulumi.JuniperMist@0.15.0-alpha.1797532662
+- pkg:nuget/Pulumi.JuniperMist@0.15.0-alpha.1797542677
 - pkg:nuget/Pulumi.JuniperMist@0.2.0
 - pkg:nuget/Pulumi.JuniperMist@0.2.0-alpha.1730179733
 - pkg:nuget/Pulumi.JuniperMist@0.2.0-alpha.1730383908
