@@ -6,3 +6,5 @@
 - pkg:nuget/Cratis.Showrunner.Payments.Mollie@2.25.2
 - pkg:nuget/Cratis.Showrunner.Payments.Mollie@2.9.0
 - pkg:nuget/Cratis.Showrunner.Payments.Mollie@3.6.0
+- pkg:nuget/Cratis.Showrunner.Payments.Mollie@4.5.3
+- pkg:nuget/Cratis.Showrunner.Payments.Mollie@4.7.0
