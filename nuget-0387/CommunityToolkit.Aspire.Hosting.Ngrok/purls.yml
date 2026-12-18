@@ -16,6 +16,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Ngrok@17.0.0-beta.1078
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Ngrok@17.0.0-beta.1090
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Ngrok@17.0.1-beta.1140
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Ngrok@17.0.1-beta.1222
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Ngrok@9.1.1-beta.134
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Ngrok@9.1.1-beta.135
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Ngrok@9.1.1-beta.136
