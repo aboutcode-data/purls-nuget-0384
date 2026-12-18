@@ -204,4 +204,5 @@
 - pkg:nuget/Terminaux@8.0.14
 - pkg:nuget/Terminaux@8.0.15
 - pkg:nuget/Terminaux@8.1.1.5
+- pkg:nuget/Terminaux@8.11.0
 - pkg:nuget/Terminaux@8.2.1
