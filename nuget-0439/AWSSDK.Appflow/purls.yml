@@ -938,3 +938,4 @@
 - pkg:nuget/AWSSDK.Appflow@4.0.101.9
 - pkg:nuget/AWSSDK.Appflow@4.0.2.3
 - pkg:nuget/AWSSDK.Appflow@4.1.100
+- pkg:nuget/AWSSDK.Appflow@4.1.100.1
