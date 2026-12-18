@@ -73,5 +73,6 @@
 - pkg:nuget/Heliton.AspNetCore.Common@8.1.0.625
 - pkg:nuget/Heliton.AspNetCore.Common@8.1.0.628
 - pkg:nuget/Heliton.AspNetCore.Common@8.1.0.656
+- pkg:nuget/Heliton.AspNetCore.Common@8.1.0.672
 - pkg:nuget/Heliton.AspNetCore.Common@8.1.0.83
 - pkg:nuget/Heliton.AspNetCore.Common@8.1.0.84
