@@ -1264,3 +1264,4 @@
 - pkg:nuget/AWSSDK.AWSSupport@4.0.101.13
 - pkg:nuget/AWSSDK.AWSSupport@4.0.101.7
 - pkg:nuget/AWSSDK.AWSSupport@4.0.101.9
+- pkg:nuget/AWSSDK.AWSSupport@4.1.100.1
