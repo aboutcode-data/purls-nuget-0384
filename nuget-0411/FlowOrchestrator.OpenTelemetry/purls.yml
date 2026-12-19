@@ -1,1 +1,2 @@
 - pkg:nuget/FlowOrchestrator.OpenTelemetry@1.34.5
+- pkg:nuget/FlowOrchestrator.OpenTelemetry@2.0.1-alpha.231
