@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Issues@11.0.1386
 - pkg:nuget/Soenneker.GitHub.Repositories.Issues@11.0.1394
 - pkg:nuget/Soenneker.GitHub.Repositories.Issues@11.0.1397
+- pkg:nuget/Soenneker.GitHub.Repositories.Issues@11.0.1401
 - pkg:nuget/Soenneker.GitHub.Repositories.Issues@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Issues@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Issues@3.0.100
