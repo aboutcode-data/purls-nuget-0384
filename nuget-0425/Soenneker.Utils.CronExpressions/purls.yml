@@ -5,6 +5,8 @@
 - pkg:nuget/Soenneker.Utils.CronExpressions@11.0.365
 - pkg:nuget/Soenneker.Utils.CronExpressions@11.0.370
 - pkg:nuget/Soenneker.Utils.CronExpressions@11.0.375
+- pkg:nuget/Soenneker.Utils.CronExpressions@11.0.378
+- pkg:nuget/Soenneker.Utils.CronExpressions@11.0.384
 - pkg:nuget/Soenneker.Utils.CronExpressions@3.0.1
 - pkg:nuget/Soenneker.Utils.CronExpressions@3.0.10
 - pkg:nuget/Soenneker.Utils.CronExpressions@3.0.100

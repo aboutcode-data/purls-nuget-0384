@@ -13,3 +13,6 @@
 - pkg:nuget/Morph.Skia@1.33.1
 - pkg:nuget/Morph.Skia@1.33.2
 - pkg:nuget/Morph.Skia@1.33.3
+- pkg:nuget/Morph.Skia@1.42.0
+- pkg:nuget/Morph.Skia@1.45.0
+- pkg:nuget/Morph.Skia@1.47.0
