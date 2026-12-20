@@ -4,3 +4,6 @@
 - pkg:nuget/Morph.Blazor@1.23.7
 - pkg:nuget/Morph.Blazor@1.23.8
 - pkg:nuget/Morph.Blazor@1.33.1
+- pkg:nuget/Morph.Blazor@1.42.0
+- pkg:nuget/Morph.Blazor@1.45.0
+- pkg:nuget/Morph.Blazor@1.47.0
