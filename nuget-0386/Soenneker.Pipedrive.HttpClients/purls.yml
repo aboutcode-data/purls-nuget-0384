@@ -13,6 +13,7 @@
 - pkg:nuget/Soenneker.Pipedrive.HttpClients@11.0.245
 - pkg:nuget/Soenneker.Pipedrive.HttpClients@11.0.250
 - pkg:nuget/Soenneker.Pipedrive.HttpClients@11.0.254
+- pkg:nuget/Soenneker.Pipedrive.HttpClients@11.0.256
 - pkg:nuget/Soenneker.Pipedrive.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Pipedrive.HttpClients@4.0.110
 - pkg:nuget/Soenneker.Pipedrive.HttpClients@4.0.114
