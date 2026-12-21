@@ -98,3 +98,5 @@
 - pkg:nuget/Ossa.TestFramework.UIIntegration.Selenium@1.4.0
 - pkg:nuget/Ossa.TestFramework.UIIntegration.Selenium@1.5.0
 - pkg:nuget/Ossa.TestFramework.UIIntegration.Selenium@1.6.1
+- pkg:nuget/Ossa.TestFramework.UIIntegration.Selenium@1.8.0
+- pkg:nuget/Ossa.TestFramework.UIIntegration.Selenium@1.8.0-beta0001
