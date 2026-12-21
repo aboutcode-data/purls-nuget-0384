@@ -86,3 +86,4 @@
 - pkg:nuget/NETool.Generator@5.7.0
 - pkg:nuget/NETool.Generator@5.7.3
 - pkg:nuget/NETool.Generator@5.8.3
+- pkg:nuget/NETool.Generator@6.0.4
