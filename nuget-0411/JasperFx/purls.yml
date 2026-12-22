@@ -85,4 +85,5 @@
 - pkg:nuget/JasperFx@3.20.3
 - pkg:nuget/JasperFx@3.21.1
 - pkg:nuget/JasperFx@3.32.0
+- pkg:nuget/JasperFx@3.36.1
 - pkg:nuget/JasperFx@3.6.0
