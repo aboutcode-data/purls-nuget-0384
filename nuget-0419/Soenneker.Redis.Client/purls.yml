@@ -215,6 +215,7 @@
 - pkg:nuget/Soenneker.Redis.Client@11.0.2423
 - pkg:nuget/Soenneker.Redis.Client@11.0.2431
 - pkg:nuget/Soenneker.Redis.Client@11.0.2433
+- pkg:nuget/Soenneker.Redis.Client@11.0.2442
 - pkg:nuget/Soenneker.Redis.Client@2.0.1
 - pkg:nuget/Soenneker.Redis.Client@2.0.2
 - pkg:nuget/Soenneker.Redis.Client@2.0.210
