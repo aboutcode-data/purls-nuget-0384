@@ -4,4 +4,5 @@
 - pkg:nuget/PRC.GRPC@1.780.0
 - pkg:nuget/PRC.GRPC@1.793.0
 - pkg:nuget/PRC.GRPC@1.817.0
+- pkg:nuget/PRC.GRPC@1.825.0
 - pkg:nuget/PRC.GRPC@707.0.0
