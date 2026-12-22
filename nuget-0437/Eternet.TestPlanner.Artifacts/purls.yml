@@ -5,3 +5,6 @@
 - pkg:nuget/Eternet.TestPlanner.Artifacts@2.8.43
 - pkg:nuget/Eternet.TestPlanner.Artifacts@2.8.44
 - pkg:nuget/Eternet.TestPlanner.Artifacts@2.8.50
+- pkg:nuget/Eternet.TestPlanner.Artifacts@2.8.59
+- pkg:nuget/Eternet.TestPlanner.Artifacts@2.8.61
+- pkg:nuget/Eternet.TestPlanner.Artifacts@2.8.62
