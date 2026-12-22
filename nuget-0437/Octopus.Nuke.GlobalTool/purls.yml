@@ -8,3 +8,6 @@
 - pkg:nuget/Octopus.Nuke.GlobalTool@11.0.424
 - pkg:nuget/Octopus.Nuke.GlobalTool@11.0.481
 - pkg:nuget/Octopus.Nuke.GlobalTool@11.0.483
+- pkg:nuget/Octopus.Nuke.GlobalTool@11.0.528
+- pkg:nuget/Octopus.Nuke.GlobalTool@11.0.535
+- pkg:nuget/Octopus.Nuke.GlobalTool@11.0.547
