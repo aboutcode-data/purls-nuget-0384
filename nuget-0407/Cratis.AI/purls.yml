@@ -93,4 +93,7 @@
 - pkg:nuget/Cratis.AI@8.54.8
 - pkg:nuget/Cratis.AI@8.55.0
 - pkg:nuget/Cratis.AI@8.55.1
+- pkg:nuget/Cratis.AI@8.55.2
+- pkg:nuget/Cratis.AI@8.55.5
+- pkg:nuget/Cratis.AI@8.56.1
 - pkg:nuget/Cratis.AI@8.9.0
