@@ -28,3 +28,5 @@
 - pkg:nuget/Moonwell.Objects@0.6.0
 - pkg:nuget/Moonwell.Objects@0.63.1
 - pkg:nuget/Moonwell.Objects@0.64.0
+- pkg:nuget/Moonwell.Objects@0.68.0
+- pkg:nuget/Moonwell.Objects@0.69.2

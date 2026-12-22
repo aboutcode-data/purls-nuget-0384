@@ -10,3 +10,5 @@
 - pkg:nuget/Moonwell.BuildTime@0.47.0
 - pkg:nuget/Moonwell.BuildTime@0.63.1
 - pkg:nuget/Moonwell.BuildTime@0.64.0
+- pkg:nuget/Moonwell.BuildTime@0.68.0
+- pkg:nuget/Moonwell.BuildTime@0.69.2
