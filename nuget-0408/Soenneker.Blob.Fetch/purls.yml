@@ -220,6 +220,7 @@
 - pkg:nuget/Soenneker.Blob.Fetch@11.0.2497
 - pkg:nuget/Soenneker.Blob.Fetch@11.0.2506
 - pkg:nuget/Soenneker.Blob.Fetch@11.0.2514
+- pkg:nuget/Soenneker.Blob.Fetch@11.0.2515
 - pkg:nuget/Soenneker.Blob.Fetch@2.0.1
 - pkg:nuget/Soenneker.Blob.Fetch@2.0.2
 - pkg:nuget/Soenneker.Blob.Fetch@2.0.211
