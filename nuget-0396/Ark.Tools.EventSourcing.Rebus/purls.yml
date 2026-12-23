@@ -163,3 +163,4 @@
 - pkg:nuget/Ark.Tools.EventSourcing.Rebus@6.0.6
 - pkg:nuget/Ark.Tools.EventSourcing.Rebus@6.1.1
 - pkg:nuget/Ark.Tools.EventSourcing.Rebus@7.0.0-beta06
+- pkg:nuget/Ark.Tools.EventSourcing.Rebus@7.3.0
