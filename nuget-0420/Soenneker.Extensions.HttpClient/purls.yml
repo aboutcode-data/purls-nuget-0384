@@ -21,6 +21,7 @@
 - pkg:nuget/Soenneker.Extensions.HttpClient@11.0.4289
 - pkg:nuget/Soenneker.Extensions.HttpClient@11.0.4305
 - pkg:nuget/Soenneker.Extensions.HttpClient@11.0.4309
+- pkg:nuget/Soenneker.Extensions.HttpClient@11.0.4324
 - pkg:nuget/Soenneker.Extensions.HttpClient@2.1.1
 - pkg:nuget/Soenneker.Extensions.HttpClient@2.1.10
 - pkg:nuget/Soenneker.Extensions.HttpClient@2.1.100
