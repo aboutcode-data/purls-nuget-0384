@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@11.0.286
 - pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@11.0.290
 - pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@11.0.293
+- pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@11.0.295
+- pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@11.0.297
 - pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@4.0.109
 - pkg:nuget/Soenneker.Cloudinary.OpenApiClientUtil@4.0.112
