@@ -19,6 +19,9 @@
 - pkg:nuget/Soenneker.Managers.Base@11.0.826
 - pkg:nuget/Soenneker.Managers.Base@11.0.835
 - pkg:nuget/Soenneker.Managers.Base@11.0.840
+- pkg:nuget/Soenneker.Managers.Base@11.0.850
+- pkg:nuget/Soenneker.Managers.Base@11.0.851
+- pkg:nuget/Soenneker.Managers.Base@11.0.852
 - pkg:nuget/Soenneker.Managers.Base@3.0.1
 - pkg:nuget/Soenneker.Managers.Base@3.0.10
 - pkg:nuget/Soenneker.Managers.Base@3.0.100
