@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Zoho.OpenApiClient@11.0.66
 - pkg:nuget/Soenneker.Zoho.OpenApiClient@11.0.68
 - pkg:nuget/Soenneker.Zoho.OpenApiClient@11.0.74
+- pkg:nuget/Soenneker.Zoho.OpenApiClient@11.0.76
 - pkg:nuget/Soenneker.Zoho.OpenApiClient@4.0.18
 - pkg:nuget/Soenneker.Zoho.OpenApiClient@4.0.29
 - pkg:nuget/Soenneker.Zoho.OpenApiClient@4.0.4
