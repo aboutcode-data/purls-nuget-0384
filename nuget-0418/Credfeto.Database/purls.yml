@@ -1120,6 +1120,7 @@
 - pkg:nuget/Credfeto.Database@1.2.251.3216-main
 - pkg:nuget/Credfeto.Database@1.2.251.3235-main
 - pkg:nuget/Credfeto.Database@1.2.251.3236-main
+- pkg:nuget/Credfeto.Database@1.2.251.3241-main
 - pkg:nuget/Credfeto.Database@1.2.26.703-main
 - pkg:nuget/Credfeto.Database@1.2.26.704-main
 - pkg:nuget/Credfeto.Database@1.2.26.705-main
