@@ -12,3 +12,4 @@
 - pkg:nuget/TabTabGo.WebStream.Notification.API@0.1.4
 - pkg:nuget/TabTabGo.WebStream.Notification.API@0.1.4-alpha01
 - pkg:nuget/TabTabGo.WebStream.Notification.API@0.1.5-alpha01
+- pkg:nuget/TabTabGo.WebStream.Notification.API@8.0.0
