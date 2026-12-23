@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.Trulioo.HttpClients@11.0.204
 - pkg:nuget/Soenneker.Trulioo.HttpClients@11.0.210
 - pkg:nuget/Soenneker.Trulioo.HttpClients@11.0.215
+- pkg:nuget/Soenneker.Trulioo.HttpClients@11.0.222
+- pkg:nuget/Soenneker.Trulioo.HttpClients@11.0.224
 - pkg:nuget/Soenneker.Trulioo.HttpClients@4.0.1
 - pkg:nuget/Soenneker.Trulioo.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Trulioo.HttpClients@4.0.119

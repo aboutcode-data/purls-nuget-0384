@@ -15,6 +15,9 @@
 - pkg:nuget/Soenneker.Sentry.HttpClients@11.0.210
 - pkg:nuget/Soenneker.Sentry.HttpClients@11.0.211
 - pkg:nuget/Soenneker.Sentry.HttpClients@11.0.217
+- pkg:nuget/Soenneker.Sentry.HttpClients@11.0.221
+- pkg:nuget/Soenneker.Sentry.HttpClients@11.0.225
+- pkg:nuget/Soenneker.Sentry.HttpClients@11.0.231
 - pkg:nuget/Soenneker.Sentry.HttpClients@4.0.121
 - pkg:nuget/Soenneker.Sentry.HttpClients@4.0.123
 - pkg:nuget/Soenneker.Sentry.HttpClients@4.0.130
