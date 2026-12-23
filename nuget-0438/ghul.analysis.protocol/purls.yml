@@ -233,6 +233,7 @@
 - pkg:nuget/ghul.analysis.protocol@96.4.0
 - pkg:nuget/ghul.analysis.protocol@96.4.6
 - pkg:nuget/ghul.analysis.protocol@96.4.7
+- pkg:nuget/ghul.analysis.protocol@97.11.0
 - pkg:nuget/ghul.analysis.protocol@97.4.0
 - pkg:nuget/ghul.analysis.protocol@97.4.1
 - pkg:nuget/ghul.analysis.protocol@97.6.1
