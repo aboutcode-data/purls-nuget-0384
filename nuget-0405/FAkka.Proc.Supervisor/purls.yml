@@ -36,5 +36,6 @@
 - pkg:nuget/FAkka.Proc.Supervisor@1.572.20
 - pkg:nuget/FAkka.Proc.Supervisor@1.572.28
 - pkg:nuget/FAkka.Proc.Supervisor@1.572.31
+- pkg:nuget/FAkka.Proc.Supervisor@1.572.39
 - pkg:nuget/FAkka.Proc.Supervisor@1.572.7-fodex001
 - pkg:nuget/FAkka.Proc.Supervisor@1.572.8
