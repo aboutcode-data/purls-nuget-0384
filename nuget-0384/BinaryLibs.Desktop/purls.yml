@@ -19,6 +19,7 @@
 - pkg:nuget/BinaryLibs.Desktop@0.161.0
 - pkg:nuget/BinaryLibs.Desktop@0.164.0
 - pkg:nuget/BinaryLibs.Desktop@0.169.4
+- pkg:nuget/BinaryLibs.Desktop@0.169.7
 - pkg:nuget/BinaryLibs.Desktop@0.74.0
 - pkg:nuget/BinaryLibs.Desktop@0.75.0
 - pkg:nuget/BinaryLibs.Desktop@0.76.0
