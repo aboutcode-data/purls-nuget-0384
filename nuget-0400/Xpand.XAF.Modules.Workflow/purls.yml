@@ -1,1 +1,3 @@
 - pkg:nuget/Xpand.XAF.Modules.Workflow@4.252.5
+- pkg:nuget/Xpand.XAF.Modules.Workflow@4.252.6
+- pkg:nuget/Xpand.XAF.Modules.Workflow@4.261.6
