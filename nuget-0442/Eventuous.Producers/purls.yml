@@ -108,3 +108,5 @@
 - pkg:nuget/Eventuous.Producers@0.9.0
 - pkg:nuget/Eventuous.Producers@0.9.1
 - pkg:nuget/Eventuous.Producers@1.0.0-alpha.0.11
+- pkg:nuget/Eventuous.Producers@1.0.0-alpha.0.12
+- pkg:nuget/Eventuous.Producers@1.0.0-alpha.0.19

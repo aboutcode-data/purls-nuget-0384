@@ -111,3 +111,5 @@
 - pkg:nuget/Eventuous.Subscriptions@0.9.0
 - pkg:nuget/Eventuous.Subscriptions@0.9.1
 - pkg:nuget/Eventuous.Subscriptions@1.0.0-alpha.0.11
+- pkg:nuget/Eventuous.Subscriptions@1.0.0-alpha.0.12
+- pkg:nuget/Eventuous.Subscriptions@1.0.0-alpha.0.19
