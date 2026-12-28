@@ -67,6 +67,7 @@
 - pkg:nuget/StockSharp.UdpDumper.Console@5.0.158
 - pkg:nuget/StockSharp.UdpDumper.Console@5.0.159
 - pkg:nuget/StockSharp.UdpDumper.Console@5.0.16
+- pkg:nuget/StockSharp.UdpDumper.Console@5.0.164
 - pkg:nuget/StockSharp.UdpDumper.Console@5.0.17
 - pkg:nuget/StockSharp.UdpDumper.Console@5.0.18
 - pkg:nuget/StockSharp.UdpDumper.Console@5.0.19
