@@ -135,3 +135,5 @@
 - pkg:nuget/OpenTraceability@2.0.0-beta.110
 - pkg:nuget/OpenTraceability@2.0.0-beta.115
 - pkg:nuget/OpenTraceability@2.0.0-beta.124
+- pkg:nuget/OpenTraceability@2.0.0-beta.127
+- pkg:nuget/OpenTraceability@2.0.0-beta.128
