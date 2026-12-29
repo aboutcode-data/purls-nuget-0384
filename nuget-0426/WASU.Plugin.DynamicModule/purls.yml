@@ -36,5 +36,6 @@
 - pkg:nuget/WASU.Plugin.DynamicModule@25.910.9
 - pkg:nuget/WASU.Plugin.DynamicModule@26.1224.8
 - pkg:nuget/WASU.Plugin.DynamicModule@26.1228.15
+- pkg:nuget/WASU.Plugin.DynamicModule@26.1229.11
 - pkg:nuget/WASU.Plugin.DynamicModule@26.811.15
 - pkg:nuget/WASU.Plugin.DynamicModule@26.812.9
