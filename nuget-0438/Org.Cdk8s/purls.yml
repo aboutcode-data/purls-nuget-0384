@@ -1703,6 +1703,7 @@
 - pkg:nuget/Org.Cdk8s@2.70.13
 - pkg:nuget/Org.Cdk8s@2.70.131
 - pkg:nuget/Org.Cdk8s@2.70.14
+- pkg:nuget/Org.Cdk8s@2.70.148
 - pkg:nuget/Org.Cdk8s@2.70.15
 - pkg:nuget/Org.Cdk8s@2.70.16
 - pkg:nuget/Org.Cdk8s@2.70.17
