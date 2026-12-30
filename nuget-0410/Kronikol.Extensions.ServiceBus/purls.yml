@@ -61,6 +61,7 @@
 - pkg:nuget/Kronikol.Extensions.ServiceBus@5.35.2
 - pkg:nuget/Kronikol.Extensions.ServiceBus@5.4.2
 - pkg:nuget/Kronikol.Extensions.ServiceBus@5.41.0
+- pkg:nuget/Kronikol.Extensions.ServiceBus@5.43.0
 - pkg:nuget/Kronikol.Extensions.ServiceBus@5.5.3
 - pkg:nuget/Kronikol.Extensions.ServiceBus@5.6.0
 - pkg:nuget/Kronikol.Extensions.ServiceBus@5.7.3

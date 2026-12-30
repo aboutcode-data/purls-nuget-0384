@@ -61,5 +61,6 @@
 - pkg:nuget/Kronikol.Extensions.BigQuery@5.35.2
 - pkg:nuget/Kronikol.Extensions.BigQuery@5.36.5
 - pkg:nuget/Kronikol.Extensions.BigQuery@5.4.2
+- pkg:nuget/Kronikol.Extensions.BigQuery@5.43.0
 - pkg:nuget/Kronikol.Extensions.BigQuery@5.6.0
 - pkg:nuget/Kronikol.Extensions.BigQuery@5.7.3
