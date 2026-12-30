@@ -141,3 +141,4 @@
 - pkg:nuget/EasyExtensions.EntityFrameworkCore.Npgsql@3.0.90
 - pkg:nuget/EasyExtensions.EntityFrameworkCore.Npgsql@3.0.91
 - pkg:nuget/EasyExtensions.EntityFrameworkCore.Npgsql@3.0.94
+- pkg:nuget/EasyExtensions.EntityFrameworkCore.Npgsql@4.0.3
