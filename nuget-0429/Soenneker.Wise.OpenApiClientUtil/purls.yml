@@ -26,6 +26,7 @@
 - pkg:nuget/Soenneker.Wise.OpenApiClientUtil@11.0.373
 - pkg:nuget/Soenneker.Wise.OpenApiClientUtil@11.0.375
 - pkg:nuget/Soenneker.Wise.OpenApiClientUtil@11.0.377
+- pkg:nuget/Soenneker.Wise.OpenApiClientUtil@11.0.379
 - pkg:nuget/Soenneker.Wise.OpenApiClientUtil@4.0.117
 - pkg:nuget/Soenneker.Wise.OpenApiClientUtil@4.0.118
 - pkg:nuget/Soenneker.Wise.OpenApiClientUtil@4.0.122
