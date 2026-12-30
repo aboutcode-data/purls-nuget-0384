@@ -1,4 +1,6 @@
 - pkg:nuget/Techne.Loom.Runtime.linux-musl-arm64@0.5.11
+- pkg:nuget/Techne.Loom.Runtime.linux-musl-arm64@0.5.13
+- pkg:nuget/Techne.Loom.Runtime.linux-musl-arm64@0.5.13-beta
 - pkg:nuget/Techne.Loom.Runtime.linux-musl-arm64@0.5.2
 - pkg:nuget/Techne.Loom.Runtime.linux-musl-arm64@0.5.3-beta
 - pkg:nuget/Techne.Loom.Runtime.linux-musl-arm64@0.5.8
