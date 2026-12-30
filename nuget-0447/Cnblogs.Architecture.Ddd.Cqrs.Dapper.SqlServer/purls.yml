@@ -58,3 +58,4 @@
 - pkg:nuget/Cnblogs.Architecture.Ddd.Cqrs.Dapper.SqlServer@21.3.4
 - pkg:nuget/Cnblogs.Architecture.Ddd.Cqrs.Dapper.SqlServer@21.6.0
 - pkg:nuget/Cnblogs.Architecture.Ddd.Cqrs.Dapper.SqlServer@22.1.0
+- pkg:nuget/Cnblogs.Architecture.Ddd.Cqrs.Dapper.SqlServer@22.3.3

@@ -46,3 +46,4 @@
 - pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.FileProviders.AliyunOss@22.0.0
 - pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.FileProviders.AliyunOss@22.1.0
 - pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.FileProviders.AliyunOss@22.3.0
+- pkg:nuget/Cnblogs.Architecture.Ddd.Infrastructure.FileProviders.AliyunOss@22.3.3
