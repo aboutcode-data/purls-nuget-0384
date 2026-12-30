@@ -12,6 +12,9 @@
 - pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.1002.0-alpha.1041
 - pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.1003.0-alpha.1046
 - pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.1003.0-alpha.1049
+- pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.1004.0
+- pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.1004.0-alpha.1054
+- pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.1005.0-alpha.1055
 - pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.201.0
 - pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.201.0-alpha.528
 - pkg:nuget/VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql@3.202.0
