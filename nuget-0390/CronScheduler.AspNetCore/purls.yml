@@ -21,3 +21,4 @@
 - pkg:nuget/CronScheduler.AspNetCore@3.0.1
 - pkg:nuget/CronScheduler.AspNetCore@3.1.0
 - pkg:nuget/CronScheduler.AspNetCore@3.2.0
+- pkg:nuget/CronScheduler.AspNetCore@5.1.1
