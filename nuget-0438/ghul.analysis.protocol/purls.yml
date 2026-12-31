@@ -249,3 +249,5 @@
 - pkg:nuget/ghul.analysis.protocol@97.7.0
 - pkg:nuget/ghul.analysis.protocol@97.8.0
 - pkg:nuget/ghul.analysis.protocol@97.9.0
+- pkg:nuget/ghul.analysis.protocol@98.2.0
+- pkg:nuget/ghul.analysis.protocol@98.3.0
