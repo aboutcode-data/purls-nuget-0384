@@ -35,3 +35,4 @@
 - pkg:nuget/ktsu.ImGui.App@3.80.0
 - pkg:nuget/ktsu.ImGui.App@3.9.0
 - pkg:nuget/ktsu.ImGui.App@4.1.1
+- pkg:nuget/ktsu.ImGui.App@4.1.3
