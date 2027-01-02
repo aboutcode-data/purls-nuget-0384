@@ -23,8 +23,10 @@
 - pkg:nuget/OpenUrzednik.Nbp@1.1.0-preview.8.g31b4958227
 - pkg:nuget/OpenUrzednik.Nbp@1.1.0-preview.83.g6941cae4c2
 - pkg:nuget/OpenUrzednik.Nbp@1.2.0-preview.69.g0179253b89
+- pkg:nuget/OpenUrzednik.Nbp@2.0.0-preview.101.g827c41c0fc
 - pkg:nuget/OpenUrzednik.Nbp@2.0.0-preview.30.ga66ab009d0
 - pkg:nuget/OpenUrzednik.Nbp@2.0.0-preview.45.gabcf03e75c
 - pkg:nuget/OpenUrzednik.Nbp@2.0.0-preview.55.g768cf298ea
 - pkg:nuget/OpenUrzednik.Nbp@2.0.0-preview.71.g76659b8476
 - pkg:nuget/OpenUrzednik.Nbp@2.0.0-preview.76.g84dd323445
+- pkg:nuget/OpenUrzednik.Nbp@2.0.0-preview.99.g5cea7ef9cf
