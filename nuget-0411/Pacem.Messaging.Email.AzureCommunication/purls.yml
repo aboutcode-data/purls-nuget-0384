@@ -12,3 +12,4 @@
 - pkg:nuget/Pacem.Messaging.Email.AzureCommunication@1.0.2
 - pkg:nuget/Pacem.Messaging.Email.AzureCommunication@1.1.0
 - pkg:nuget/Pacem.Messaging.Email.AzureCommunication@2.0.0-alpoge
+- pkg:nuget/Pacem.Messaging.Email.AzureCommunication@2.0.1-bernini
