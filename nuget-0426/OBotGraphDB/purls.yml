@@ -12,6 +12,10 @@
 - pkg:nuget/OBotGraphDB@27.0.12
 - pkg:nuget/OBotGraphDB@27.0.13
 - pkg:nuget/OBotGraphDB@27.0.22
+- pkg:nuget/OBotGraphDB@27.0.26
 - pkg:nuget/OBotGraphDB@27.0.3
+- pkg:nuget/OBotGraphDB@27.0.33
+- pkg:nuget/OBotGraphDB@27.0.35
+- pkg:nuget/OBotGraphDB@27.0.37
 - pkg:nuget/OBotGraphDB@27.0.5
 - pkg:nuget/OBotGraphDB@27.0.9
